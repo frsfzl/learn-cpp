@@ -1,0 +1,16 @@
+OK
+hello world
+(nil)
+-3
+-3
+0
+greeting
+n
+(2 found)
+greeting: hello world
+(1 found)
+19
+hello world , again
+OK
+-3
+bye

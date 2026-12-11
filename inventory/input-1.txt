@@ -1,0 +1,13 @@
+4
+widget 10 2.50
+gadget 3 19.99
+bolt 200 0.15
+spring 45 0.80
+list
+value
+cheapest
+restock gadget 7
+sell widget 4
+list
+value
+quit

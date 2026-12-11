@@ -1,0 +1,32 @@
+# Every error path. Errors go to stderr with the line number.
+SET
+SET bad-key! hello
+SET greeting
+SET greeting   hello world  
+GET
+GET greeting extra words
+GET greeting
+get GREETING
+FLY away
+INCR greeting
+INCR n abc
+INCR n 5 6
+INCR n -3
+INCR n 2147483648
+INCR n +4
+INCR n 12abc
+GET n
+DEL nope
+KEYS a b
+KEYS
+FIND
+FIND lo wo
+APPEND greeting   , again
+GET greeting
+SET abcdefghijklmnopqrstuvwxyz:123456 x
+SET abcdefghijklmnopqrstuvwxyz:12345 x
+QUIT now
+    # an indented comment
+		
+GET n
+quit

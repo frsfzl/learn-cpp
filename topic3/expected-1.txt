@@ -1,0 +1,36 @@
+OK
+OK
+OK
+OK
+Ada Lovelace
+C
+user:1:name
+user:1:lang
+(2 found)
+user:1:name
+user:1:lang
+user:2:name
+user:2:lang
+(4 found)
+14
+Linus Torvalds
+1
+2
+12
+12
+user:1:name: Ada Lovelace
+(1 found)
+(0 found)
+1
+0
+user:1:name
+user:2:name
+user:2:lang
+visits
+(4 found)
+OK
+motto: The quick brown fox jumps over the lazy dog
+(1 found)
+49
+The quick brown fox jumps over the lazy dog twice
+bye

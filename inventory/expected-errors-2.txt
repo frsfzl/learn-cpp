@@ -1,0 +1,6 @@
+Error: only 5 lamp in stock
+Error: no item named sprocket
+Error: amount must be positive
+Error: expected a number
+Error: unknown command fly
+Error: expected a number

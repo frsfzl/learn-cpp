@@ -1,0 +1,27 @@
+# A normal session. Every command here succeeds.
+SET user:1:name Ada Lovelace
+SET user:1:lang C++
+SET user:2:name Linus
+set user:2:lang    C    
+GET user:1:name
+GET user:2:lang
+KEYS user:1:
+KEYS
+
+APPEND user:2:name Torvalds
+GET user:2:name
+INCR visits
+INCR visits
+Incr visits 10
+GET visits
+FIND Lovelace
+FIND user
+DEL user:1:lang
+DEL user:1:lang
+KEYS
+SET motto   The quick brown fox jumps over the lazy dog   
+FIND fox
+APPEND motto twice
+GET motto
+QUIT
+SET never this line is after QUIT

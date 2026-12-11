@@ -1,0 +1,16 @@
+line 2: usage: SET key value
+line 3: invalid key 'bad-key!'
+line 4: usage: SET key value
+line 6: usage: GET key
+line 7: usage: GET key
+line 10: unknown command 'FLY'
+line 11: value is not an integer
+line 12: amount is not an integer
+line 13: usage: INCR key [amount]
+line 15: amount is not an integer
+line 16: amount is not an integer
+line 17: amount is not an integer
+line 20: usage: KEYS [prefix]
+line 22: usage: FIND text
+line 26: invalid key 'abcdefghijklmnopqrstuvwxyz:123456'
+line 28: usage: QUIT

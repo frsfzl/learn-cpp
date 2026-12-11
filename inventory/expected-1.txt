@@ -1,0 +1,13 @@
+widget: 10 @ $2.50 = $25.00
+gadget: 3 @ $19.99 = $59.97
+bolt: 200 @ $0.15 = $30.00
+spring: 45 @ $0.80 = $36.00
+Total value: $150.97
+Cheapest: bolt at $0.15
+Restocked gadget, now 10 in stock
+Sold 4 widget, now 6 in stock
+widget: 6 @ $2.50 = $15.00
+gadget: 10 @ $19.99 = $199.90
+bolt: 200 @ $0.15 = $30.00
+spring: 45 @ $0.80 = $36.00
+Total value: $280.90

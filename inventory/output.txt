@@ -1,0 +1,9 @@
+Sold 5 lamp, now 0 in stock
+Restocked cable, now 40 in stock
+Applied 10.00% discount
+lamp: 0 @ $21.60 = $0.00
+cable: 40 @ $3.15 = $126.00
+fuse: 12 @ $1.08 = $12.96
+Cheapest: fuse at $1.08
+Sold 2 fuse, now 10 in stock
+Total value: $136.80

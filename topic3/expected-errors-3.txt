@@ -1,0 +1,3 @@
+line 66: store full
+line 67: store full
+line 69: store full
