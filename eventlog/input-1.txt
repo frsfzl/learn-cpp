@@ -1,0 +1,31 @@
+# Sensor log, happy path. Lines starting with # are comments.
+ADD temp 21 22 19 25
+ADD humid 40 42
+
+ADD temp   18    30
+STATS temp
+STATS humid
+COPY temp backup
+SENSORS
+    # an indented comment
+DROP backup 20
+STATS backup
+STATS temp
+HIST temp 15 5
+CHUNK temp 4
+CHUNK humid 5
+ADD door 1
+ADD door 0 1 1 0
+CLEAR humid
+STATS humid
+ADD humid 55
+SENSORS
+DEL backup
+SENSORS
+ADD pressure -12 -3 0 7 -20 15
+STATS pressure
+HIST pressure -10 5
+DROP pressure 0
+CHUNK pressure 2
+QUIT
+ADD temp 99

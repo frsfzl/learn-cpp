@@ -1,0 +1,251 @@
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+OK 3
+s0: count=3 sum=0 min=0 max=0 mean=0.00
+s99: count=3 sum=594 min=99 max=297 mean=198.00
+OK 1000
+big: count=1000 sum=499500 min=0 max=999 mean=499.50
+[100,300): 200
+[300,500): 200
+[500,700): 200
+[700,900): 200
+[900,1100): 100
+outside: 100
+dropped 990
+990 991 992 (sum 2973)
+993 994 995 (sum 2982)
+996 997 998 (sum 2991)
+999 (sum 999)
+(4 chunks)
+990 991 992 993 994 995 996 997 998 999 (sum 9945)
+(1 chunks)
+990 991 992 993 994 995 996 997 998 999 (sum 9945)
+(1 chunks)
+OK 10
+s5: count=10 sum=9945 min=990 max=999 mean=994.50
+OK 10
+s5: count=10 sum=9945 min=990 max=999 mean=994.50
+dropped 10
+s5: no readings
+big: count=10 sum=9945 min=990 max=999 mean=994.50
+(0 chunks)
+[0,1): 0
+[1,2): 0
+[2,3): 0
+[3,4): 0
+[4,5): 0
+outside: 0
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK 1
+OK
+OK
+s97: count=3 sum=582 min=97 max=291 mean=194.00
+OK
+OK
+big: no readings
+[0,10): 0
+[10,20): 0
+[20,30): 0
+[30,40): 0
+[40,50): 0
+outside: 0
+(0 chunks)
+OK 1
+big: count=1 sum=5 min=5 max=5 mean=5.00
+s3 (3 readings)
+s5 (0 readings)
+s7 (3 readings)
+s9 (3 readings)
+s11 (3 readings)
+s13 (3 readings)
+s15 (3 readings)
+s17 (3 readings)
+s19 (3 readings)
+s21 (3 readings)
+s23 (3 readings)
+s25 (3 readings)
+s27 (3 readings)
+s29 (3 readings)
+s31 (3 readings)
+s33 (3 readings)
+s35 (3 readings)
+s37 (3 readings)
+s39 (3 readings)
+s41 (3 readings)
+s43 (3 readings)
+s45 (3 readings)
+s47 (3 readings)
+s49 (3 readings)
+s51 (3 readings)
+s53 (3 readings)
+s55 (3 readings)
+s57 (3 readings)
+s59 (3 readings)
+s61 (3 readings)
+s63 (3 readings)
+s65 (3 readings)
+s67 (3 readings)
+s69 (3 readings)
+s71 (3 readings)
+s73 (3 readings)
+s75 (3 readings)
+s77 (3 readings)
+s79 (3 readings)
+s81 (3 readings)
+s83 (3 readings)
+s85 (3 readings)
+s87 (3 readings)
+s89 (3 readings)
+s91 (3 readings)
+s93 (3 readings)
+s95 (3 readings)
+s97 (3 readings)
+big (1 readings)
+s0 (1 readings)
+(50 sensors)

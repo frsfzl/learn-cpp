@@ -1,0 +1,42 @@
+ADD
+ADD temp
+ADD temp 1 2 x3 4
+ADD temp 1 2 3
+STATS
+STATS temp extra
+STATS nosuch
+HIST temp 0
+HIST temp zero 10
+HIST temp 0 10.5
+HIST temp 0 0
+HIST temp 0 -3
+HIST nosuch 0 10
+CHUNK temp
+CHUNK temp 0
+CHUNK temp two
+CHUNK nosuch 2
+DROP temp
+DROP temp +4
+DROP nosuch 4
+DROP temp 2147483648
+CLEAR
+CLEAR nosuch
+COPY temp
+COPY nosuch temp2
+DEL
+DEL nosuch
+SENSORS now
+QUIT now
+add temp 5
+Stats temp
+		
+  	 # tabbed comment
+#ADD temp 99
+ADD temp 7 -0 -2147483648
+STATS temp
+SENSORS
+DEL temp
+STATS temp
+SENSORS
+ADD win 3 4
+STATS win

@@ -1,0 +1,9 @@
+OK 3
+OK 6
+temp: count=6 sum=-2147483635 min=-2147483648 max=7 mean=-357913939.17
+temp (6 readings)
+(1 sensors)
+OK
+(0 sensors)
+OK 2
+win: count=2 sum=7 min=3 max=4 mean=3.50
