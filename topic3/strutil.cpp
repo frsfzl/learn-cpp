@@ -76,7 +76,8 @@ bool is_valid_key(std::string_view key) {
         return false;
     }
     for (char ch : key) {
-        if (!(std::isalnum(ch) || ch == '_' || ch == ':')) {
+        if (!((ch >= 'a' && ch <= 'z') || (ch >= 'A' && ch <= 'Z') || (ch >= '0' && ch <= '9') ||
+              ch == '_' || ch == ':')) {
             return false;
         }
     }
