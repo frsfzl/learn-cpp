@@ -1,0 +1,52 @@
+OK 4
+OK 2
+OK 6
+temp: count=6 sum=135 min=18 max=30 mean=22.50
+humid: count=2 sum=82 min=40 max=42 mean=41.00
+OK 6
+temp (6 readings)
+humid (2 readings)
+backup (6 readings)
+(3 sensors)
+dropped 2
+backup: count=4 sum=98 min=21 max=30 mean=24.50
+temp: count=6 sum=135 min=18 max=30 mean=22.50
+[15,20): 2
+[20,25): 2
+[25,30): 1
+[30,35): 1
+[35,40): 0
+outside: 0
+21 22 19 25 (sum 87)
+18 30 (sum 48)
+(2 chunks)
+40 42 (sum 82)
+(1 chunks)
+OK 1
+OK 5
+OK
+humid: no readings
+OK 1
+temp (6 readings)
+humid (1 readings)
+backup (4 readings)
+door (5 readings)
+(4 sensors)
+OK
+temp (6 readings)
+humid (1 readings)
+door (5 readings)
+(3 sensors)
+OK 6
+pressure: count=6 sum=-13 min=-20 max=15 mean=-2.17
+[-10,-5): 0
+[-5,0): 1
+[0,5): 1
+[5,10): 1
+[10,15): 0
+outside: 3
+dropped 3
+0 7 (sum 7)
+15 (sum 15)
+(2 chunks)
+bye

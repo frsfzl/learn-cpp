@@ -1,0 +1,31 @@
+line 1: usage: ADD name value...
+line 2: usage: ADD name value...
+line 3: 'x3' is not an integer
+line 5: usage: STATS name
+line 6: usage: STATS name
+line 7: no sensor 'nosuch'
+line 8: usage: HIST name lo width
+line 9: 'zero' is not an integer
+line 10: '10.5' is not an integer
+line 11: width must be positive
+line 12: width must be positive
+line 13: no sensor 'nosuch'
+line 14: usage: CHUNK name size
+line 15: size must be positive
+line 16: 'two' is not an integer
+line 17: no sensor 'nosuch'
+line 18: usage: DROP name threshold
+line 19: '+4' is not an integer
+line 20: no sensor 'nosuch'
+line 21: '2147483648' is not an integer
+line 22: usage: CLEAR name
+line 23: no sensor 'nosuch'
+line 24: usage: COPY from to
+line 25: no sensor 'nosuch'
+line 26: usage: DEL name
+line 27: no sensor 'nosuch'
+line 28: usage: SENSORS
+line 29: usage: QUIT
+line 30: unknown command 'add'
+line 31: unknown command 'Stats'
+line 39: no sensor 'temp'
