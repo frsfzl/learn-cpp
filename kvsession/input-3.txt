@@ -1,0 +1,420 @@
+# topic 5, input 3: long lines, many commands, and no QUIT at the end
+SET big qw7b3pdkhx4py8gpan0rlykei2iiaannkksum8nlmytbx0kjqevtavetwt4ul44ldqbwzb90xya2clmhp3w6w7q3gxsc1fnv6xjvr8ftutlfjt4kdf8zcpwq30jdc5vnii0gk1xjd0sj3k735u4rs4zjhy8l5vlf5r696xewctx9r5qsvla49qur3s6wwrw0wl2xv7j7kmx4sf0k70t9rbmk2lolc4okdihul4m9c03wyenpxawzr0h9xc9tgs86vswi008x3jky4mifwaygu8juy11o5s4yykqt5q0but5sj4bh2psciza489rp4cp5rjss547hbits8vs7b3wxicaq93g8ma114y4zms3eta1s4tjk495v8j18deorfebv1ez5dhhohis2jll0kenc9gyerdhzia1fu55wxdisj6s99oqe9pqs7ipx3ylibvfcfh63py34ug7b8ydj1ohf5niywpsvwyyiws1x7cnlzegcclmmc54wa14t1u33gmjkexy4j9qhrkspc4cwxudb34jhus3pkcmbofzxtl3xse3kplnc1ra3d20kcc97wgep5f4dpd5zddq02tdcml6zm8ofugf8kenb28w51y7iat2o9hit4fqzuii8f4pf1prd5pdmsxge0uy9asib2jbd1rgy9iuetkiq5usce89bbhdiw1qbo71ixmvwakkgr7kj211hvu2o31k2dk845agi0dnacp4wz3nmrmt97wpxwpd5zwjjp5ycgkzgsmu448fmyag6lybubt6y648z29d8j0xb7nssebfw0tarpecftw9n47fhpv81zayyl7nuyug9xpgnstreke0loe800o147pt0rfvl0bjhs9l1mugved5i7eum3yo4gamkhfvjxg2ul9gxgemnuxl3fpz83yahxia5yve5sbh4wmvyjs5fhs0ve71do0prejrg941l8ypf2wifajxbbq93y7fdnm2a47fr46bdkz61cnb001yakvjtm1exnz0mri4xsahk3eeyc0jmb5u3i3pexbal1frixvnjs79fshgzxtx492piqb8ayip4daan0o6ptd6pcywb9t22ghx7ryytke2dn7yg6t9x0i3we5an3cdfhvjxvqr4jhqqbqykpq2lidw9ha3c5cb0h072o8hefce3t78erhztq3ttau753yjnqun3fjwf127zlmi5k62wbj1r568n9pk09qusgmq1w7q5fhhvggsld8ylvqg0vgtesv00eetelcg60g30eo0b8sg6uxe3ygkph8gf8y1hrt931cn6iylmu7eitd3t296qskq34zgim3g2oipkf2q3k4gtqwd89hnbv457svdsi70s0xismca5kt0s03v76uak5a843xco8a4hmkk6pzgy0oranpe6x1togx992dq7aj1d3ammgl3244s7eb3nb26mevmg8xflozac1dtmyzkhymniz2j0br37mrfo1092mmuqcm8kxg1xjsla8j1ga93uf5jxadx4q2v80kz192bo4sg6e84ofugfu0luwcth7ffc564n2tj1r2e7psfteys0gkw1fvnwg3ug5uc2dostq367w66f620mz1hie2uctx0gla2jtcgdefsss1oc13skv76z33clx4ufh2rxvhyz2qij83wrll0azuqmj173hsycmmzp56bh9tgvvwkacm5cr47ncovuox3bchmgthpehwvq0krtezlp5at4od9nygs5cqa3jhfpuxp5aau7zwurns2jamoatfopnynsinkh5o2tqfl38gw47ata9kktyr4vim299mgb5ls8bmrkrzrfwthpbory2qe4z5jz48dzcm6qv6lx1kyodso0547l3452ppuojfh238aja5ihce12lhbv187vok5659udua5cnm9qrtop2e54ov0qnx1auhjpuspwpsg94qh87rcjgg2tj8ouulc11yahq7zfgaut93ijx9trf117a34t4gt7ep1hgp6y7m477xmjbbhz0a3v9ou5qno54qerf9s1c3dldo17jnwpe71lo25i2kx4h3te3uxpe6rxt7cwxwkoy70xr00olbvcgm174h1mxozhcyuowk0vrt5ukoc3uof5wtftjv65k4mz2rbmg0k6bvqbb9w1h7olusnzki4sz3uquvcsz49pqegfg0gxi50c4xuqh79mh5iewsiodyhi2en2erag7no165thoi95x5bi0ricyc0kw3450ouw41hb8bm82ivu0fvryeheee6jem51wypxmmftrc0youijam2mdaxq555e29eul7cebugh4a8p3bpywhchm4urox3npmlmhy4br4naob81jjyqlv8guqmx8xl1k5pvdk79sqjh2eh7iqxrd2o4o3l8kqxm1bcrv0oxha3u6hv35y9ft5n1qcexv1x9qmgqiqjfmfkxei9qr1hysz21pfinxo6pryk3w0yirwf6vkzeyh99slb856mb25evvkp29atk4g0wx8j9qppljlq152pl07cjlxmasnzai2qjf3vke8n2mw53ejrejfgfq13oo415ez3tup4aibrwe29yo3f995pv1znlwuom57eu818sj8qwqxxmdyiytkavuiiv0pvzppt5i7nzhj6t1cfrvj1nb4vj7xzckst2fblgfbcv128r6xz0crgkmy6wbnjfmqi9tysd2lisiwpm2kp556ioojt86ou817lclt53drr5tdafomm5rnkomvlz3bwlhkwzk0p7a3rp0eej9ni1nz13jl2varrt91gd89wsvfhj8w4snec1mp6lvhbbfdwq0tha16vd8abtxl0wuwh9pwk1mm64qu240qq6st6mrnym5ctx64x36zr8619swm55xacir3zgtmhji1muui3znpxc9b7986z0vc4bm4exvog84k7m74d736pwhcmck4fz2hvpmqlmpy81l3yne16dyzfm5s1q7qu4eih8vhjhbf0btgqqbqv2q74gi9ss83tbi4gxlrqrzd8zlye3kc0yfsvecdwwx670fimsxog0levxcdxfhbxifikt2ondb3qe59ic8kjektsn5pl51qj8y837vmk7cpm9s7ectl8ohzcthnbze08v96gd09d7s69k6lorn3w4ur8n0p4omxhkqdax4vjxlqujdsh0lcs0321i5ojlpo864tdsg0jbjogubiwbjsqbcn6aqahl83wpvdvul1vf95mk9cl4sz92yzvl9vop3n4tadc3gsf3yeefutsbf2g2omnh7wz9vl6ft6riiva6tuwvv46n0u7bzhf90a2bihwzl5adf9rhvyzf98q8gg3cyma3lq4gbma8qjnmg4atecngh41plj6s5c30zgdvog62hwna8ycowqf3ac4542q36acsfx7tlwtaz6yqbq7ilvvu309ek6v1wgiesqb8ew4ju6f5mv6kxpwkdg0fjtfqw8tm87bmhf0j22pybp63cf5m1pdfyp2c8rwhqh22mdzjdqteth69mlyr1h60greajhtfxq8c1knptctlhck3cx1e6nqrnyv4zg2b0jr7l8ah2spyrjuzxqpgycb1hnsuvi2mnqz1bw8xh7vo7vzrhpvoniyny65g42kz8y6lw8o6k1qgbkxbib8uz2ex8enkqz8bjxmaqihn7hfkw8ubu74b0yabhw1hxlw00zhm4x7bniqmllpgnf5g9ksad1tbgaclqbw2k7x2t0p8jloinjjgy5n8fvg3x5cgqdtr84oe8qvp4pmmad2vqd6vskci8uv965j886lk9hu6lnpbj4hhlebnjpr2yal8ymmsfhsz7adbiogv0v841dsi24o7g0b4gf1is3ffkb1lwslhlhgkp8ex12l58ho6qhrgska9ohi8vy3ceec6ln0h0vwdozemobfc2mg1apghyzbt8xm4fy6gtymgx77rftss0io16rbgmzw5g13ou07cs4vb26j2bkyhntne4jhbgs5c1n6jp8ao1987220u5cikknco1dauftchrf7h5ir19412b26clihr25kf3wfropf9huafl6f047heehl3q9medrdiukuvx7388r66an03y2vwujq2aulx6qe8p3m6w4qoaqa6t0wkpwnwyr5efrig4hfe7m23peiku7kuz6ot9iut3mk523v9gjuuqvu9net42g1ruekuujd7bkyw05u1ke2vdbaf0j2rlpxvmj8orv616sa9u5w7en26kbwn27hfm8ff73izvn1vjk9fupm91p6zfs7fah2to82x5ovvudk85yk1em1heqne058y15memn99sub2qo6a01oaxkf41sa9piilvri59hfvvp58s33bmhttfwedkru550s21xbgwrmjs6fhi6icrp4slmg022pykisx0l3stu25yns81he4abfe0cvqkkxip60hamg55l0qf42zeqtcz97prupyaa6uu0a7ttvbmjzbgxu5ons7ma4706ccw3g23y30j8tq8ci6aifyhy6nku7z99wzx7dthed54untxag8t36t1jhu2acnnckkibdeh2bx4tmzikscld16f0q87hl93c5b5r6vuwj8r4vxs1mbpf8eiydc9bqsbnkf6lumbdfvk0jxftfmipuqlh6fovpcpihz7bdvh1txzcfz7o88ci4cfaa9d9ga0iuqnn37gdpi29x1jjbyd2lvnjck72z1i4osb33vm8kkyrvu34e1ct7qqfsi9m93n63epmolsot5ujsg8iahvnqwhn7nyq0p0aezg26802nmu4ispb5o5j7jt8q8wr1xa9xh8bmnaw7s32wu3a36ix13plsozdcq5uqhh3t8z8hlhq15k8fryz06dycdbb3ygtuamim6mqjwto34ksp2zdbxyzxh8pxpb88sqqeuo60qnd0wkklomaol17kafxix82ddi3g111u4jvhwmsgsd4m4vwx6zko4j6q50ur5p7x60w59bcpp64o3
+GET big
+SET key0 value0
+DEL key0
+SET key1 value1
+SET key2 value2
+SET key3 value3
+DEL key1
+SET key4 value4
+SET key5 value5
+SET key6 value6
+DEL key2
+SET key0 value7
+SET key1 value8
+SET key2 value9
+DEL key3
+SET key3 value10
+SET key4 value11
+SET key5 value12
+DEL key4
+SET key6 value13
+SET key0 value14
+SET key1 value15
+DEL key5
+SET key2 value16
+SET key3 value17
+SET key4 value18
+DEL key6
+SET key5 value19
+SET key6 value20
+SET key0 value21
+DEL key0
+SET key1 value22
+SET key2 value23
+SET key3 value24
+DEL key1
+SET key4 value25
+SET key5 value26
+SET key6 value27
+DEL key2
+SET key0 value28
+SET key1 value29
+SET key2 value30
+DEL key3
+SET key3 value31
+SET key4 value32
+SET key5 value33
+DEL key4
+SET key6 value34
+SET key0 value35
+SET key1 value36
+DEL key5
+SET key2 value37
+SET key3 value38
+SET key4 value39
+DEL key6
+SET key5 value40
+SET key6 value41
+SET key0 value42
+DEL key0
+SET key1 value43
+SET key2 value44
+SET key3 value45
+DEL key1
+SET key4 value46
+SET key5 value47
+SET key6 value48
+DEL key2
+SET key0 value49
+KEYS
+COUNT
+SET key1 value50
+SET key2 value51
+DEL key3
+SET key3 value52
+SET key4 value53
+SET key5 value54
+DEL key4
+SET key6 value55
+SET key0 value56
+SET key1 value57
+DEL key5
+SET key2 value58
+SET key3 value59
+SET key4 value60
+DEL key6
+SET key5 value61
+SET key6 value62
+SET key0 value63
+DEL key0
+SET key1 value64
+SET key2 value65
+SET key3 value66
+DEL key1
+SET key4 value67
+SET key5 value68
+SET key6 value69
+DEL key2
+SET key0 value70
+SET key1 value71
+SET key2 value72
+DEL key3
+SET key3 value73
+SET key4 value74
+SET key5 value75
+DEL key4
+SET key6 value76
+SET key0 value77
+SET key1 value78
+DEL key5
+SET key2 value79
+SET key3 value80
+SET key4 value81
+DEL key6
+SET key5 value82
+SET key6 value83
+SET key0 value84
+DEL key0
+SET key1 value85
+SET key2 value86
+SET key3 value87
+DEL key1
+SET key4 value88
+SET key5 value89
+SET key6 value90
+DEL key2
+SET key0 value91
+SET key1 value92
+SET key2 value93
+DEL key3
+SET key3 value94
+SET key4 value95
+SET key5 value96
+DEL key4
+SET key6 value97
+SET key0 value98
+SET key1 value99
+DEL key5
+KEYS
+COUNT
+SET key2 value100
+SET key3 value101
+SET key4 value102
+DEL key6
+SET key5 value103
+SET key6 value104
+SET key0 value105
+DEL key0
+SET key1 value106
+SET key2 value107
+SET key3 value108
+DEL key1
+SET key4 value109
+SET key5 value110
+SET key6 value111
+DEL key2
+SET key0 value112
+SET key1 value113
+SET key2 value114
+DEL key3
+SET key3 value115
+SET key4 value116
+SET key5 value117
+DEL key4
+SET key6 value118
+SET key0 value119
+SET key1 value120
+DEL key5
+SET key2 value121
+SET key3 value122
+SET key4 value123
+DEL key6
+SET key5 value124
+SET key6 value125
+SET key0 value126
+DEL key0
+SET key1 value127
+SET key2 value128
+SET key3 value129
+DEL key1
+SET key4 value130
+SET key5 value131
+SET key6 value132
+DEL key2
+SET key0 value133
+SET key1 value134
+SET key2 value135
+DEL key3
+SET key3 value136
+SET key4 value137
+SET key5 value138
+DEL key4
+SET key6 value139
+SET key0 value140
+SET key1 value141
+DEL key5
+SET key2 value142
+SET key3 value143
+SET key4 value144
+DEL key6
+SET key5 value145
+SET key6 value146
+SET key0 value147
+DEL key0
+SET key1 value148
+SET key2 value149
+KEYS
+COUNT
+SET key3 value150
+DEL key1
+SET key4 value151
+SET key5 value152
+SET key6 value153
+DEL key2
+SET key0 value154
+SET key1 value155
+SET key2 value156
+DEL key3
+SET key3 value157
+SET key4 value158
+SET key5 value159
+DEL key4
+SET key6 value160
+SET key0 value161
+SET key1 value162
+DEL key5
+SET key2 value163
+SET key3 value164
+SET key4 value165
+DEL key6
+SET key5 value166
+SET key6 value167
+SET key0 value168
+DEL key0
+SET key1 value169
+SET key2 value170
+SET key3 value171
+DEL key1
+SET key4 value172
+SET key5 value173
+SET key6 value174
+DEL key2
+SET key0 value175
+SET key1 value176
+SET key2 value177
+DEL key3
+SET key3 value178
+SET key4 value179
+SET key5 value180
+DEL key4
+SET key6 value181
+SET key0 value182
+SET key1 value183
+DEL key5
+SET key2 value184
+SET key3 value185
+SET key4 value186
+DEL key6
+SET key5 value187
+SET key6 value188
+SET key0 value189
+DEL key0
+SET key1 value190
+SET key2 value191
+SET key3 value192
+DEL key1
+SET key4 value193
+SET key5 value194
+SET key6 value195
+DEL key2
+SET key0 value196
+SET key1 value197
+SET key2 value198
+DEL key3
+SET key3 value199
+KEYS
+COUNT
+SET key4 value200
+SET key5 value201
+DEL key4
+SET key6 value202
+SET key0 value203
+SET key1 value204
+DEL key5
+SET key2 value205
+SET key3 value206
+SET key4 value207
+DEL key6
+SET key5 value208
+SET key6 value209
+SET key0 value210
+DEL key0
+SET key1 value211
+SET key2 value212
+SET key3 value213
+DEL key1
+SET key4 value214
+SET key5 value215
+SET key6 value216
+DEL key2
+SET key0 value217
+SET key1 value218
+SET key2 value219
+DEL key3
+SET key3 value220
+SET key4 value221
+SET key5 value222
+DEL key4
+SET key6 value223
+SET key0 value224
+SET key1 value225
+DEL key5
+SET key2 value226
+SET key3 value227
+SET key4 value228
+DEL key6
+SET key5 value229
+SET key6 value230
+SET key0 value231
+DEL key0
+SET key1 value232
+SET key2 value233
+SET key3 value234
+DEL key1
+SET key4 value235
+SET key5 value236
+SET key6 value237
+DEL key2
+SET key0 value238
+SET key1 value239
+SET key2 value240
+DEL key3
+SET key3 value241
+SET key4 value242
+SET key5 value243
+DEL key4
+SET key6 value244
+SET key0 value245
+SET key1 value246
+DEL key5
+SET key2 value247
+SET key3 value248
+SET key4 value249
+DEL key6
+KEYS
+COUNT
+SET key5 value250
+SET key6 value251
+SET key0 value252
+DEL key0
+SET key1 value253
+SET key2 value254
+SET key3 value255
+DEL key1
+SET key4 value256
+SET key5 value257
+SET key6 value258
+DEL key2
+SET key0 value259
+SET key1 value260
+SET key2 value261
+DEL key3
+SET key3 value262
+SET key4 value263
+SET key5 value264
+DEL key4
+SET key6 value265
+SET key0 value266
+SET key1 value267
+DEL key5
+SET key2 value268
+SET key3 value269
+SET key4 value270
+DEL key6
+SET key5 value271
+SET key6 value272
+SET key0 value273
+DEL key0
+SET key1 value274
+SET key2 value275
+SET key3 value276
+DEL key1
+SET key4 value277
+SET key5 value278
+SET key6 value279
+DEL key2
+SET key0 value280
+SET key1 value281
+SET key2 value282
+DEL key3
+SET key3 value283
+SET key4 value284
+SET key5 value285
+DEL key4
+SET key6 value286
+SET key0 value287
+SET key1 value288
+DEL key5
+SET key2 value289
+SET key3 value290
+SET key4 value291
+DEL key6
+SET key5 value292
+SET key6 value293
+SET key0 value294
+DEL key0
+SET key1 value295
+SET key2 value296
+SET key3 value297
+DEL key1
+SET key4 value298
+SET key5 value299
+KEYS
+COUNT
+GET key3
+SET kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk v
+KEYS
+# the last line has no newline, so the session never sees it
+GET big

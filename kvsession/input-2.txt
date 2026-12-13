@@ -1,0 +1,32 @@
+# topic 5, input 2: every error, a full store, odd whitespace
+set a 1
+HELLO world
+SET a
+SET a 1 2
+GET
+GET a b
+DEL
+COUNT now
+KEYS all
+QUIT now
+SET k1 v1
+SET k2 v2
+SET k3 v3
+SET k4 v4
+SET k5 v5
+COUNT
+SET k6 v6
+GET k6
+SET k3 updated-while-full
+GET k3
+DEL k1
+SET k6 v6
+KEYS
+		
+   # indented comment
+GET	k6
+GET k2
+
+COUNT
+QUIT
+GET k2

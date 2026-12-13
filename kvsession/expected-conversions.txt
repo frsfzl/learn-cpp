@@ -1,0 +1,8 @@
+http is port 80
+listen on port 8080, backlog 16
+timeout 30s
+7/2
+connect to localhost:6379
+connect to example.com:443
+buffer capacity 64
+store max_keys 10

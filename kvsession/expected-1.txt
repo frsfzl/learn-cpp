@@ -1,0 +1,15 @@
+OK
+OK
+VALUE faris
+VALUE cpp
+COUNT 2
+OK
+VALUE ada
+KEYS name lang
+VALUE cpp
+DELETED
+NOT_FOUND
+NOT_FOUND
+KEYS name
+COUNT 1
+BYE

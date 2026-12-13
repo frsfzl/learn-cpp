@@ -4,9 +4,6 @@
 // Build:
 //   g++ -std=c++20 -Wall -Wextra -g -fsanitize=address,undefined stats.cpp eventlog.cpp -o eventlog
 
-#include <endian.h>
-#include <pthread.h>
-
 #include <charconv>
 #include <iomanip>
 #include <iostream>
@@ -317,9 +314,6 @@ int main() {
     //   - Split each line into words. Skip it if there are no words or the
     //     first word starts with '#'.
     //   - Otherwise pass the words to handle_line. Stop when it returns false.
-    (void)handle_line;  // remove these three lines once
-    (void)split_words;  // the functions are used
-    (void)parse_int;
     std::string line;
     int line_no = 0;
     while (std::getline(std::cin, line)) {

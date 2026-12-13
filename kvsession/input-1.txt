@@ -1,0 +1,19 @@
+# topic 5, input 1: the happy path
+SET name faris
+SET lang cpp
+GET name
+GET lang
+COUNT
+
+SET name ada
+GET name
+KEYS
+   GET    lang
+DEL lang
+GET lang
+DEL lang
+KEYS
+COUNT
+QUIT
+SET after quit
+GET name

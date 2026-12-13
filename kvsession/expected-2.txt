@@ -1,0 +1,27 @@
+ERR unknown command 'set'
+ERR unknown command 'HELLO'
+ERR usage: SET key value
+ERR usage: SET key value
+ERR usage: GET key
+ERR usage: GET key
+ERR usage: DEL key
+ERR usage: COUNT
+ERR usage: KEYS
+ERR usage: QUIT
+OK
+OK
+OK
+OK
+OK
+COUNT 5
+ERR store full
+NOT_FOUND
+OK
+VALUE updated-while-full
+DELETED
+OK
+KEYS k2 k3 k4 k5 k6
+VALUE v6
+VALUE v2
+COUNT 5
+BYE

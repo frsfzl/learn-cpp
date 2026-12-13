@@ -1,0 +1,3 @@
+session 1 opened
+session 1 closed: 27 commands, 11 errors
+server stopped: 5 keys
