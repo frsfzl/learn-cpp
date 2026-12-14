@@ -48,15 +48,20 @@ int LineBuffer::live_count() { return live_; }
 //         (it's the same function as in C).
 void LineBuffer::append(std::string_view bytes) {
     std::size_t needed = size_ + bytes.size();
-    while (needed > capacity_) {
-        capacity_ *= 2;
+    if (needed > capacity_) {
+        std::size_t bigger = capacity_;
+        while (needed > bigger) {
+            bigger *= 2;
+        }
+
+        char* fresh = new char[bigger];
+        for (std::size_t i = 0; i < size_; ++i) {
+            fresh[i] = data_[i];
+        }
+        delete[] data_;
+        data_ = fresh;
+        capacity_ = bigger;
     }
-    char* fresh = new char[capacity_];
-    for (std::size_t i = 0; i < size_; ++i) {
-        fresh[i] = data_[i];
-    }
-    delete[] data_;
-    data_ = fresh;
     std::memcpy(&data_[size_], bytes.data(), bytes.size());
     size_ = needed;
 }

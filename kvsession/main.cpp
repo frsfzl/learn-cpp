@@ -38,13 +38,27 @@ int main(int argc, char* argv[]) {
     }
 
     KvStore store{kMaxKeys};
-    Session session{store, 1};
-    std::vector<char> chunk(chunk_size);
-    // Ask for chunk_size bytes at a time. gcount() says how many the last read got.
-    while (std::cin.read(chunk.data(), static_cast<std::streamsize>(chunk.size()))) {
-        std::string_view bytes{chunk.data(), static_cast<std::size_t>(std::cin.gcount())};
-        if (!session.receive(bytes)) {
-            break;
+    // This fixed the error of the session destructor body being called after the session ended
+    // message. That is because before I added the curly braces, the session object would get
+    // destroyed at the end of the main function, but that would be after the last print statement.
+    // introducing curly braces makes it so that the session is destroyed immediately after the
+    // while loop ends.
+    {
+        Session session{store, 1};
+        std::vector<char> chunk(chunk_size);
+        // Ask for chunk_size bytes at a time. gcount() says how many the last read got.
+        // The previous condition in the while loop made it so that the last few leftover bytes
+        // never were processed, because the conditional stopped when the input stream was in a
+        // failed state. The stream becomes in a failed state when there is less input to read than
+        // the chunk size. So adding an additional check so the server only stops when all the bytes
+        // have been consumed is what I did here. A short read sets failbit, so the loop skips the
+        // last few bytes
+        while (std::cin.read(chunk.data(), static_cast<std::streamsize>(chunk.size())) ||
+               std::cin.gcount() != 0) {
+            std::string_view bytes{chunk.data(), static_cast<std::size_t>(std::cin.gcount())};
+            if (!session.receive(bytes)) {
+                break;
+            }
         }
     }
     std::cerr << "server stopped: " << store.size() << " keys\n";
