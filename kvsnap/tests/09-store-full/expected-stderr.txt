@@ -1,0 +1,1 @@
+kvsnap: store full (max_keys 3)

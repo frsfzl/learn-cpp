@@ -1,0 +1,3 @@
+loaded 2 keys from snapshot.txt
+changed a: 1 -> one
+changed b: 2 -> two

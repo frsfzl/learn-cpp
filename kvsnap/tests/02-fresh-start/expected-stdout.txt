@@ -1,0 +1,4 @@
+no snapshot at snapshot.txt, starting empty
+changed a: 1 -> 10
+journal: 6 applied, 0 skipped
+wrote 3 keys to snapshot.txt

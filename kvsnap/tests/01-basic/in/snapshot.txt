@@ -1,0 +1,4 @@
+name faris
+color red
+motto stay-curious-and-keep-shipping-code
+lang c

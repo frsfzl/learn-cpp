@@ -1,0 +1,2 @@
+no snapshot at data/snapshot.txt, starting empty
+journal: 2 applied, 0 skipped

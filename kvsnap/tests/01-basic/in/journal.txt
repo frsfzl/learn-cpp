@@ -1,0 +1,11 @@
+SET color blue
+SET lang cpp
+SET motto read-the-asan-report-from-the-top-down-every-single-time
+SET city durham
+DEL name
+SET onlykey
+DEL ghost
+FROB x y
+SET color tan
+
+SET city durham
