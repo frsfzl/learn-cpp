@@ -1,0 +1,2 @@
+kvsnap: journal.txt:6: skipped bad line
+kvsnap: journal.txt:8: skipped bad line

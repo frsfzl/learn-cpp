@@ -36,7 +36,7 @@ Fd::~Fd() {
     }
 }
 
-int Fd::get() const noexcept { return valid() ? fd_ : -1; }
+int Fd::get() const noexcept { return fd_; }
 
 bool Fd::valid() const noexcept { return fd_ >= 0; }
 
@@ -89,14 +89,14 @@ std::string Fd::read_all() const {
     }
     std::string out;
     char chunk[4096];
-    ssize_t bytes = ::read(fd_, chunk, sizeof chunk);
-    while (bytes != 0) {
+    while (true) {
+        ssize_t bytes = ::read(fd_, chunk, sizeof chunk);
+        if (bytes == 0) break;
         if (bytes < 0) {
             if (errno == EINTR) continue;
             throw std::system_error(errno, std::generic_category(), "read");
         }
-        out.append(chunk, bytes);
-        bytes = ::read(fd_, chunk, sizeof chunk);
+        out.append(chunk, static_cast<std::size_t>(bytes));
     }
     return out;
 }

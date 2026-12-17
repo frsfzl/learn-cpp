@@ -37,12 +37,12 @@ int main(int argc, char* argv[]) {
     }
     try {
         run(argv[1]);
-    } catch (std::exception e) {
-        std::cerr << "kvsnap: " << e.what() << '\n';
-        return 1;
     } catch (const std::system_error& e) {
         // System errors also show the errno number, which helps when searching for the cause.
         std::cerr << "kvsnap: " << e.what() << " (errno " << e.code().value() << ")\n";
+        return 1;
+    } catch (const std::exception& e) {
+        std::cerr << "kvsnap: " << e.what() << '\n';
         return 1;
     }
     return 0;

@@ -20,12 +20,13 @@ class AtomicFile {
     void write(std::string_view data);
     void commit();
 
-    std::string path() const noexcept;
-    std::string temp_path() const noexcept;
+    const std::string& path() const noexcept;
+    const std::string& temp_path() const noexcept;
     bool committed() const noexcept;
 
    private:
     std::string path_;
+    std::string temp_path_;
     Fd fd_;
-    bool committed_;
+    bool committed_ = false;
 };
