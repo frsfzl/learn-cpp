@@ -1,0 +1,3 @@
+SET bob here
+GET bob
+GET who

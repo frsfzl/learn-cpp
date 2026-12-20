@@ -1,0 +1,28 @@
+connected a (open fds: 1)
+connected b (open fds: 2)
+connected c (open fds: 3)
+connected d (open fds: 4)
+connected e (open fds: 5)
+[d] BYE
+disconnected d (commands: 1, open fds: 4)
+[a] OK
+[b] OK
+[c] OK
+[e] OK
+disconnected b (commands: 1, open fds: 3)
+[c] 2
+[e] 1
+[a] OK
+[c] (nil)
+[e] 1
+[a] 3
+disconnected c (commands: 3, open fds: 2)
+[e] 1
+[a] 5
+[e] 4
+[a] 4
+disconnected a (commands: 5, open fds: 1)
+[e] 3
+disconnected e (commands: 6, open fds: 0)
+all clients disconnected, 4 keys in store
+saved 4 keys to snapshot.txt

@@ -1,0 +1,10 @@
+connected alice (open fds: 1)
+connected bob (open fds: 2)
+[alice] OK
+[bob] 1
+[bob] (nil)
+[alice] dropped 7 bytes of unterminated input
+disconnected alice (commands: 1, open fds: 1)
+disconnected bob (commands: 2, open fds: 0)
+all clients disconnected, 1 keys in store
+saved 1 keys to snapshot.txt

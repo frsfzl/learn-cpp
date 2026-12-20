@@ -1,0 +1,6 @@
+connected alice (open fds: 1)
+[alice] OK
+[alice] OK
+disconnected alice (commands: 2, open fds: 0)
+all clients disconnected, 2 keys in store
+saved 2 keys to snapshot.txt

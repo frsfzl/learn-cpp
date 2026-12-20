@@ -1,0 +1,12 @@
+connected flood (open fds: 1)
+connected calm (open fds: 2)
+[flood] OK
+[calm] 1
+[calm] OK
+[calm] yes
+[calm] 2
+disconnected calm (commands: 4, open fds: 1)
+[flood] ERR line too long
+disconnected flood (commands: 1, open fds: 0)
+all clients disconnected, 2 keys in store
+saved 2 keys to snapshot.txt

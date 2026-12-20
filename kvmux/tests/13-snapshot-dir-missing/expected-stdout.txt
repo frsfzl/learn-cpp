@@ -1,0 +1,5 @@
+connected alice (open fds: 1)
+[alice] OK
+[alice] 1
+disconnected alice (commands: 2, open fds: 0)
+all clients disconnected, 1 keys in store

@@ -1,0 +1,19 @@
+connected filler (open fds: 1)
+[filler] OK
+[filler] OK
+[filler] OK
+[filler] OK
+[filler] OK
+[filler] OK
+[filler] OK
+[filler] OK
+[filler] OK
+[filler] OK
+[filler] ERR store full (max_keys 10)
+[filler] OK
+[filler] 1
+[filler] OK
+[filler] 10
+disconnected filler (commands: 15, open fds: 0)
+all clients disconnected, 10 keys in store
+saved 10 keys to snapshot.txt

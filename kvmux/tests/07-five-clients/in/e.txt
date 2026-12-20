@@ -1,0 +1,6 @@
+SET e 5
+GET a
+GET a2
+DEL b
+SIZE
+GET c

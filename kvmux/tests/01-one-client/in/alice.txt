@@ -1,0 +1,14 @@
+SET name alice
+GET name
+SET motto hello   world  
+GET motto
+GET nobody
+DEL name
+DEL name
+SIZE
+set lower case works
+GET lower
+FOO bar
+SET onlykey
+GET a b
+SIZE now

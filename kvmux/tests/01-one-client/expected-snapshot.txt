@@ -1,0 +1,2 @@
+motto hello   world
+lower case works

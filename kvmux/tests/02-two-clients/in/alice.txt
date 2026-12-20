@@ -1,0 +1,4 @@
+SET color red
+GET color
+SET color blue
+GET shape

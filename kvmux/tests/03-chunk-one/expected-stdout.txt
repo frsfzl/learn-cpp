@@ -1,0 +1,11 @@
+connected alice (open fds: 1)
+connected bob (open fds: 2)
+[bob] (nil)
+[alice] OK
+[bob] 1
+disconnected bob (commands: 2, open fds: 1)
+[alice] 1
+[alice] OK
+disconnected alice (commands: 3, open fds: 0)
+all clients disconnected, 2 keys in store
+saved 2 keys to snapshot.txt

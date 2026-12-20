@@ -1,0 +1,5 @@
+GET who
+GET bob
+SET carol joined
+JOIN dave.txt
+SIZE

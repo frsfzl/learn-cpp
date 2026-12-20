@@ -1,0 +1,13 @@
+connected alice (open fds: 1)
+connected bob (open fds: 2)
+[alice] OK
+[alice] BYE
+disconnected alice (commands: 2, open fds: 1)
+[bob] v
+[bob] v
+[bob] v
+[bob] (nil)
+[bob] BYE
+disconnected bob (commands: 5, open fds: 0)
+all clients disconnected, 1 keys in store
+saved 1 keys to snapshot.txt

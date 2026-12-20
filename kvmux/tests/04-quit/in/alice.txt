@@ -1,0 +1,4 @@
+SET k v
+QUIT
+SET never happens
+GET k

@@ -1,0 +1,18 @@
+connected alice (open fds: 1)
+[alice] OK
+[alice] alice
+[alice] OK
+[alice] hello   world
+[alice] (nil)
+[alice] 1
+[alice] 0
+[alice] 1
+[alice] OK
+[alice] case works
+[alice] ERR unknown command 'FOO'
+[alice] ERR usage: SET key value
+[alice] ERR usage: GET key
+[alice] ERR usage: SIZE
+disconnected alice (commands: 14, open fds: 0)
+all clients disconnected, 2 keys in store
+saved 2 keys to snapshot.txt

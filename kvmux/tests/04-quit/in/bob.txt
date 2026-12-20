@@ -1,0 +1,6 @@
+GET k
+GET k
+GET k
+GET never
+quit
+SET after quit

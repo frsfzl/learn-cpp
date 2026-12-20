@@ -1,0 +1,24 @@
+connected alice (open fds: 1)
+connected bob (open fds: 2)
+[alice] OK
+[bob] OK
+connected carol (open fds: 3)
+[alice] OK
+[bob] here
+[bob] alice
+[carol] alice
+[alice] alice
+disconnected bob (commands: 3, open fds: 2)
+[carol] here
+[alice] ERR nobody.txt: No such file or directory
+[carol] OK
+[alice] OK
+connected dave (open fds: 3)
+[carol] OK
+[dave] joined
+disconnected alice (commands: 5, open fds: 2)
+[carol] 4
+disconnected dave (commands: 1, open fds: 1)
+disconnected carol (commands: 5, open fds: 0)
+all clients disconnected, 4 keys in store
+saved 4 keys to snapshot.txt

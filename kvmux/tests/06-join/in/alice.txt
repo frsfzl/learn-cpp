@@ -1,0 +1,5 @@
+SET who alice
+JOIN carol.txt
+GET who
+JOIN nobody.txt
+SET after join

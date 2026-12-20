@@ -1,0 +1,14 @@
+connected alice (open fds: 1)
+connected bob (open fds: 2)
+[alice] OK
+[bob] OK
+[alice] red
+[bob] red
+[alice] OK
+[bob] blue
+[bob] 2
+[alice] circle
+disconnected bob (commands: 4, open fds: 1)
+disconnected alice (commands: 4, open fds: 0)
+all clients disconnected, 2 keys in store
+saved 2 keys to snapshot.txt

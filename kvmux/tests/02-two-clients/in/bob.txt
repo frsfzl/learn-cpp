@@ -1,0 +1,4 @@
+SET shape circle
+GET color
+GET color
+SIZE
