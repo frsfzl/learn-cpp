@@ -8,3 +8,36 @@
 // gets used. Every other decision is yours: the members, which functions are const,
 // noexcept, explicit or inline, and how you write the copy and move functions.
 #pragma once
+
+#include <string_view>
+
+class ByteBuffer {
+   public:
+    ByteBuffer() noexcept = default;
+    explicit ByteBuffer(std::string_view bytes);
+
+    ~ByteBuffer();
+
+    ByteBuffer(const ByteBuffer& other);
+    ByteBuffer& operator=(const ByteBuffer& other);
+
+    ByteBuffer(ByteBuffer&& other) noexcept;
+    ByteBuffer& operator=(ByteBuffer&& other) noexcept;
+
+    void append(std::string_view bytes);
+    void consume(std::size_t n);
+    void clear() noexcept;
+
+    std::string_view view() const noexcept;
+    std::size_t size() const noexcept;
+    std::size_t capacity() const noexcept;
+    bool empty() const noexcept;
+
+    static long allocation_count() noexcept;
+
+   private:
+    char* bytes_ = nullptr;
+    std::size_t size_ = 0;
+    std::size_t capacity_ = 0;
+    inline static long allocations_ = 0;
+};

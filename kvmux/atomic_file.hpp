@@ -18,8 +18,9 @@
 #include "fd.hpp"
 
 class AtomicFile {
-public:
-    // Opens path + ".tmp" for writing. Throws std::system_error ("PATH.tmp: reason").
+   public:
+    // Opens path + ".tmp" for writing. Throws std::system_error ("PATH.tmp: reason").ething to copy
+    // depends on the new bytes. So when the
     explicit AtomicFile(const std::string& path);
 
     // If not committed: closes and deletes the temp file. The file at path is untouched.
@@ -27,6 +28,9 @@ public:
 
     AtomicFile(const AtomicFile&) = delete;
     AtomicFile& operator=(const AtomicFile&) = delete;
+
+    AtomicFile(AtomicFile&&) noexcept;
+    AtomicFile& operator=(AtomicFile&&) noexcept;
 
     // Appends data to the temp file. Throws std::logic_error after commit().
     void write(std::string_view data);
@@ -40,10 +44,11 @@ public:
     const std::string& temp_path() const noexcept { return temp_path_; }
     bool committed() const noexcept { return committed_; }
 
-private:
+   private:
     // temp_path_ is initialized from path_, and fd_ from temp_path_, so this order matters.
     std::string path_;
     std::string temp_path_;
     Fd fd_;
     bool committed_ = false;
+    bool pending_ = true;
 };

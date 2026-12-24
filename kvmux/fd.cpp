@@ -110,16 +110,33 @@ void Fd::write_all(std::string_view data) const {
 
 // TODO 1: move constructor. Use the member initializer list. Remember what the header says
 // about open_count().
-Fd::Fd([[maybe_unused]] Fd&& other) noexcept {}
+Fd::Fd(Fd&& other) noexcept : fd_(other.release()) {
+    if (valid()) ++open_count_;
+}
 
 // TODO 2: move assignment. Three things to get right: the descriptor this Fd owned before,
 // open_count(), and a = std::move(a). Two of the topic 6 functions above do most of the work.
-Fd& Fd::operator=([[maybe_unused]] Fd&& other) noexcept {
+Fd& Fd::operator=(Fd&& other) noexcept {
+    reset(other.release());
     return *this;
 }
 
 // TODO 3: read_some. One ::read() that succeeds, retrying only on EINTR. Read straight into
 // a std::string that you sized first, then shrink it to what you got.
-std::string Fd::read_some([[maybe_unused]] std::size_t max) const {
-    return "";
+std::string Fd::read_some(std::size_t max) const {
+    if (max == 0) {
+        throw std::invalid_argument("Invalid argument for max");
+    }
+    if (!valid()) throw std::logic_error("Empty Fd");
+    std::string buf(max, '\0');
+    while (true) {
+        ssize_t n = ::read(fd_, buf.data(), max);
+        if (n >= 0) {
+            buf.resize(static_cast<std::size_t>(n));
+            return buf;
+        }
+        if (errno != EINTR) {
+            throw std::system_error(errno, std::generic_category(), "read");
+        }
+    }
 }
